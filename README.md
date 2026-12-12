@@ -1,16 +1,13 @@
-## Hi there 👋
+# Aidana Kuat
 
-<!--
-**Aidana-Kuat/Aidana-Kuat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student at Allegheny College. I build software tools and research how AI systems make decisions together.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Trace](https://github.com/pathakanshu/trace)
+
+**1st place, Agentic AI track at JacHacks 2026**
+
+Trace is a disaster-response app that keeps reports from different sources connected so users can see where information came from. I built the Media tab and evidence checks for uploaded images.
+
+[My code: Media tab](https://github.com/pathakanshu/trace/blob/main/features/media/MediaTab.jac) · [My code: Evidence checks](https://github.com/pathakanshu/trace/blob/main/walkers/evidence.jac)
