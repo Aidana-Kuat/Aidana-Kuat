@@ -17,3 +17,9 @@ Trace is a disaster-response app that keeps reports from different sources conne
 I built an interactive budgeting tool with Quarto and JavaScript. It estimates how much of a salary is left each month after rent, student loan payments, and other expenses across four U.S. cities.
 
 [Try the calculator](https://aidana-kuat.github.io/Affordability-calculator/)
+
+### [PseudoTest AI](https://github.com/IsseiHasegawa/PseudoTest-AI)
+
+A SteelHacks team project that uses mutation testing to find weak Python tests and NVIDIA Nemotron to propose stronger ones. I added the `uv` project setup so contributors can install and run the CLI in a consistent environment.
+
+[My contribution: uv project setup](https://github.com/IsseiHasegawa/PseudoTest-AI/pull/1)
