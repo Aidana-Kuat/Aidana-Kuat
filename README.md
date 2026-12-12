@@ -50,6 +50,8 @@ I study when large language models make the same mistakes and how that affects t
 
 I use MMLU-Pro questions to measure how often models get the same questions wrong. I compare majority voting with methods that combine the models’ probability estimates, and I evaluate both accuracy and calibration.
 
+[Research repository (private)](https://github.com/BeyondVote/mechanism)
+
 ## Open source
 
 ### [GatorGrade and GatorGrader](https://github.com/GatorEducator/gatorgrade)
