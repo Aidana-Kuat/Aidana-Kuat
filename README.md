@@ -42,7 +42,13 @@ A team tool that prioritizes tests under a CI time budget. I authored the demo p
 
 ## Research
 
-**Beyond Majority Vote.** My independent study examines when LLMs make the same mistakes and how that affects the reliability of combining their answers.
+### Beyond Majority Vote: When Should AI Systems Trust Each Other?
+
+**Independent study · Allegheny College**
+
+I study when large language models make the same mistakes and how that affects the reliability of combining their answers. When several models agree, I want to know how much extra confidence that agreement should give us.
+
+I use MMLU-Pro questions to measure how often models get the same questions wrong. I compare majority voting with methods that combine the models’ probability estimates, and I evaluate both accuracy and calibration.
 
 ## Open source
 
