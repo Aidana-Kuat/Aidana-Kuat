@@ -26,8 +26,10 @@ A SteelHacks team project that uses mutation testing to find weak Python tests a
 
 ## Open source
 
-### [GatorGrade](https://github.com/GatorEducator/gatorgrade)
+### [GatorGrade and GatorGrader](https://github.com/GatorEducator/gatorgrade)
 
-I submitted a Python fix for invalid YAML configuration in GatorGrade, a tool that runs automated assignment checks. The fix makes invalid `setup` values produce a clear CLI error. I also added regression tests for invalid types and malformed YAML front matter.
+I contributed to two open-source tools for automated assignment grading. I reported bugs, proposed testing improvements, participated in issue discussions, and reviewed pull requests.
 
-[My pull request: YAML setup validation](https://github.com/GatorEducator/gatorgrade/pull/301) · [Code and tests](https://github.com/GatorEducator/gatorgrade/pull/301/files)
+- **Issue reports:** Reported intermittent command-check failures and a CLI output-format bug across repeated runs. [GatorGrade #263](https://github.com/GatorEducator/gatorgrade/issues/263) · [GatorGrader #368](https://github.com/GatorEducator/gatorgrader/issues/368)
+- **Testing and review:** Proposed broader end-to-end grading coverage and reviewed changes for shell timeouts and report history. [Testing proposal](https://github.com/GatorEducator/gatorgrade/issues/319) · [Shell runner review](https://github.com/GatorEducator/gatorgrade/pull/265#pullrequestreview-5685331541) · [Report history review](https://github.com/GatorEducator/gatorgrade/pull/312#pullrequestreview-6283373967)
+- **Code contribution:** Submitted a fix that gives invalid YAML `setup` values a clear CLI error and added regression tests. [PR #301](https://github.com/GatorEducator/gatorgrade/pull/301)
