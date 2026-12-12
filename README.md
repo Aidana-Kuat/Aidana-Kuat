@@ -23,3 +23,11 @@ I built an interactive budgeting tool with Quarto and JavaScript. It estimates h
 A SteelHacks team project that uses mutation testing to find weak Python tests and NVIDIA Nemotron to propose stronger ones. I added the `uv` project setup so contributors can install and run the CLI in a consistent environment.
 
 [My contribution: uv project setup](https://github.com/IsseiHasegawa/PseudoTest-AI/pull/1)
+
+## Open source
+
+### [GatorGrade](https://github.com/GatorEducator/gatorgrade)
+
+I submitted a Python fix for invalid YAML configuration in GatorGrade, a tool that runs automated assignment checks. The fix makes invalid `setup` values produce a clear CLI error. I also added regression tests for invalid types and malformed YAML front matter.
+
+[My pull request: YAML setup validation](https://github.com/GatorEducator/gatorgrade/pull/301) · [Code and tests](https://github.com/GatorEducator/gatorgrade/pull/301/files)
