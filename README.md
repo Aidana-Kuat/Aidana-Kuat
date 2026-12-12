@@ -24,6 +24,10 @@ A SteelHacks team project that uses mutation testing to find weak Python tests a
 
 [My contribution: uv project setup](https://github.com/IsseiHasegawa/PseudoTest-AI/pull/1)
 
+### [thetool](https://github.com/Aidana-Kuat/thetool)
+
+I built a Python command-line tool that runs a script against multiple inputs and reports which runs pass, fail, or time out.
+
 ## Open source
 
 ### [GatorGrade and GatorGrader](https://github.com/GatorEducator/gatorgrade)
